@@ -1,6 +1,6 @@
-# Hi 👋, I'm Rahul Maurya
+# Hi 👋, I'm Rahul Maurya. I'm having 1.5 years of experience in manual & Automation. 
 
-### QA Automation Engineer | Software Tester from India
+### Test Engineer | QA Automation Engineer | Software Tester from India
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=rahulhbx&label=Profile%20views&color=0e75b6&style=flat" alt="rahulhbx" />
